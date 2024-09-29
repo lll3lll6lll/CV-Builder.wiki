@@ -25,8 +25,8 @@
 
 Название должно быть копией названия ветки.
 
-* **feature/WEL-345-add-footer-links** превращается в **Feature: WEL-345 add footer links**
-* **fix/WEL-224-fix-my-hands** превращается в **Fix: WEL-224 fix my hands**
+* **feature/add-footer-links** превращается в **Feature: add footer links**
+* **fix/fix-my-hands** превращается в **Fix: fix my hands**
 
 ### PR на улучшение кода (не задачи)
 Можно и нужно создавать ветки например **_improve/eslint-style_** для улучшения кода.
