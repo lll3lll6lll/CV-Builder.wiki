@@ -1,22 +1,22 @@
-Welcome to the CV-Builder wiki!
+### Welcome to the CV-Builder wiki!
 
 
 Перед тем как приступать к написанию кода, всегда делаем новую ветку из main ветки.
 Перед тем как создавать PR необходимо обновить main и вмерджить его в свою ветку (чтоб подхватить последние изменения и избежать конфликтов)
 
-===== Оформление branches =======
+# Оформление branches  
 Именование веток происходит по смешанному git flow
 
-feature/ 
-improve/
-fix/
-hotfix/
+* feature/
+* improve/
+* fix/
+* hotfix/
 
 Первая часть отвечает за тип внесенных правок.
 Вторая помогает быстро ответить на два вопроса, какая это задача, что там примерно находится.
 
-Пример:
+### Пример:
 
-feature/create-ui-component-button
-fix/fix-my-hands
+* feature/create-ui-component-button 
+* fix/fix-my-hands
 
